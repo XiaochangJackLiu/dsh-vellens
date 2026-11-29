@@ -1,0 +1,4 @@
+- insert:
+    - id: vellens-decision-inbox
+      name: '@vellens/decision-inbox'
+      config: {}

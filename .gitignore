@@ -1,0 +1,12 @@
+node_modules/
+client.js
+*.log
+coverage/
+.env
+.env.*
+.dsh/
+.dsh-home/
+*.sqlite
+*.sqlite3
+*.db
+.DS_Store

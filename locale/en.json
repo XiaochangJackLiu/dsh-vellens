@@ -1,0 +1,10 @@
+{
+  "meta": {
+    "title": "Vellens Decision Inbox",
+    "description": "Session-scoped human decisions beside the DSH conversation, with explicit read-only relationships, agent delivery and recorded execution evidence."
+  },
+  "inbox": {
+    "title": "Decision Inbox",
+    "open": "Open decision inbox"
+  }
+}

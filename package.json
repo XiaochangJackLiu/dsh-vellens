@@ -1,0 +1,71 @@
+{
+  "name": "@vellens/decision-inbox",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Session-scoped Decision Inbox for DeepSeek Harness Web: human decisions, agent delivery, execution outcomes and recorded repository evidence",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "src",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "docs"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  },
+  "scripts": {
+    "build:client": "node scripts/build-client.mjs",
+    "verify:a2ui": "node scripts/verify-a2ui.mjs",
+    "test:host": "node --test test/*.test.js",
+    "typecheck": "tsc --noEmit",
+    "check:privacy": "node features/public-commit-gate/check.mjs --indexed",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@a2ui/agent": "0.1.0",
+    "@a2ui/markdown-it": "0.2.2",
+    "@a2ui/react": "0.15.0",
+    "@a2ui/web_core": "0.15.0",
+    "markdown-it": "14.1.0",
+    "zod": "3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "esbuild": "^0.25.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "typescript": "~5.9.3"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/XiaochangJackLiu/dsh-vellens.git"
+  },
+  "engines": {
+    "node": ">=24.18.0 <25"
+  },
+  "packageManager": "pnpm@12.18.0"
+}
