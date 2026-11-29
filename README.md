@@ -4,6 +4,8 @@ DeepSeek Harness Web 的会话决策收件箱。Agent 将需要人判断的问�
 
 这是一个独立的本地插件源码仓库，MIT 授权。没有模型账号、服务端托管或 npm/Marketplace 发布。
 
+当前版本：[v0.1.0 Release](https://github.com/XiaochangJackLiu/dsh-vellens/releases/tag/v0.1.0)。发版按可验收的用户里程碑推进，规则见 [RELEASING.md](RELEASING.md)。
+
 ## 当前能力
 
 - 原生右侧栏列表和详情，按当前工作区及来源会话筛选、计数和刷新；来源未知的旧卡默认不显示，不会删除。
@@ -23,7 +25,7 @@ DeepSeek Harness Web 的会话决策收件箱。Agent 将需要人判断的问�
 ## 从源码构建并安装
 
 ~~~sh
-git clone https://github.com/XiaochangJackLiu/dsh-vellens.git
+git clone --branch v0.1.0 --depth 1 https://github.com/XiaochangJackLiu/dsh-vellens.git
 cd dsh-vellens
 pnpm install --frozen-lockfile
 pnpm run build:client
