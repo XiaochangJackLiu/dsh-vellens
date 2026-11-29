@@ -53,4 +53,8 @@ plugin_manager install_bundle target=<absolute checkout directory>
 
 [本次导出验证](docs/verification.md)记录准确覆盖范围，区分独立隔离 DSH Web 与真实用户配置。界面没有卡时不会制造示例决策。历史无来源记录不会默认显示，不提供认领/迁移；部分旧 pending 关联只显示引用文字。A2UI host demo 保留为兼容构建检查，不是完整 UI。
 
+## 开发与协作
+
+开发规范统一见 [CONTRIBUTING.md](CONTRIBUTING.md)：每个 feature 独立 branch/worktree/spec，固定 Codex 设计与独立验收、DSH 实施会话；相依任务先明确契约，再集成。发版规则仍以 [RELEASING.md](RELEASING.md) 为准。
+
 MIT 仅适用于本仓库作者代码。外部依赖保留自身授权，见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
